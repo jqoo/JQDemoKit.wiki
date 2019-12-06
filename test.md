@@ -1,5 +1,0 @@
-adfasdfasd### ## 
-***
-sdfasd#+BEGIN_QUOTE
-1. * 
-#+END_QUOTE
